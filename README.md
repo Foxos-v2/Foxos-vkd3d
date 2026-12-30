@@ -17,13 +17,11 @@ Upstream: https://gitlab.winehq.org/wine/vkd3d
 
 ## 包结构
 
-以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。
+以下按包内文件集合分组；同一组内的包具有相同的目录/文件结构。表格中的 `<br>` 表示换行。
 
 | 适用版本 | 目录与文件 |
 | --- | --- |
-| 2.14.1 | 根目录: `system32`, `syswow64`  
-`system32`: `d3d12.dll`, `d3d12core.dll`  
-`syswow64`: `d3d12.dll`, `d3d12core.dll` |
+| 2.14.1 | `system32`: `d3d12.dll`, `d3d12core.dll`<br>`syswow64`: `d3d12.dll`, `d3d12core.dll` |
 
 ## 上游与后续更新
 
