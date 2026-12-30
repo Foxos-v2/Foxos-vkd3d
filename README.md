@@ -11,6 +11,8 @@ Upstream: https://gitlab.winehq.org/wine/vkd3d
 
 这些是预编译输出包，不含源码、补丁或构建脚本。上传后以 Release 资产保存，不进入 Git 文件树。
 
+目标环境：**FoxOS glibc 版**（不是 bionic）。
+
 | 文件 | 版本 | 大小（字节） | SHA-256 |
 | --- | --- | ---: | --- |
 | [vkd3d2.14.1.tar.gz](https://github.com/Foxos-v2/Foxos-vkd3d/releases/download/vkd3d-packages/vkd3d2.14.1.tar.gz) | 2.14.1 | 2,846,259 | `763770e2a7c581c13d49be2af7634a1c7453ee05c96f75163225394c35923831` |
